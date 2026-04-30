@@ -1,0 +1,91 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+:root {
+    --heading: "Poppins", sans-serif;
+    --body: "Inter", sans-serif;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--heading);
+}
+
+button {
+    font-family: var(--heading);
+}
+
+body {
+    font-family: var(--body);
+}
+
+.card {
+    margin-top: 20px;
+    width: 320px;
+    overflow: hidden;
+    height: 450px;
+    border-radius: 24px;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    transition: all 0.2s ease-in-out;
+}
+
+.card-img {
+    border-radius: 10px;
+    position: relative;
+    width: 100%;
+    height: 200px;
+     background-color: #f8f8f8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-info {
+    background-color: #ffffff;
+    text-align: center;
+    color: rgb(7, 7, 7);
+    width: 100%;
+    height: 100%;
+    padding-top: 10px;
+}
+
+.card-info .mybutton {
+    border-radius: 15px;
+    color: white;
+    background-image: linear-gradient(to right, #4b6cb7 0%, #314470 51%, #182848 100%);
+}
+.card-info .mybutton a{
+   color: #f8f8f8;;
+}
+.card-info button:nth-child(1) {
+    border-radius: 15px;
+    color: #858080;
+}
+.card-info button a {
+    border-radius: 15px;
+    color: #858080;
+    text-decoration: none;
+}
+.card-info button a:hover {
+   color: #f8f8f8;
+    
+}
+.card-info .mybutton:hover{
+ background-position: left center;
+  background-image: linear-gradient(to right, #182848 0%, #314470 51%, #4b6cb7 100%);
+  transition: transform 0.3s ease;
+}
+div select {
+    width: 320px;
+    font-family: var(--heading);
+    border-radius: 12px;
+    padding: 10px;
+    background-color: #f5f2f2;
+}
+.card-img img{
+  object-fit: contain;
+}

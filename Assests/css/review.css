@@ -1,0 +1,65 @@
+
+   .main{
+  display: flex;
+  align-items:center;
+  justify-content: space-around;
+  padding: 60px;
+}
+
+
+.img{
+  width: 90%;
+  height: auto;
+  background-color: lightgray;
+  border-radius: 20px;
+}
+
+.img img{
+  width: 100%;
+  display: block;
+}
+
+
+.teext{
+  width: 50%;
+  margin-left: 10%;
+  color: black;
+  font-weight: bold;
+}
+
+.teext h1{
+  font-size: 28px;
+  font-weight: bolder;
+   color: black;
+ 
+}
+
+.teext p{
+  margin-top: 15px;
+}
+
+
+.bttn{
+  margin-top: 20px;
+  background-color: rgb(255, 0, 0);
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 15px;
+  text-align: center;
+}
+
+
+.bttn:hover{
+  background-color: rgb(49, 15, 4);
+}
+.bttn a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+.bttn{
+  margin-left: 10%;
+}
+
+ 

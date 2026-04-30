@@ -1,0 +1,56 @@
+
+
+
+.heading{
+    text-align: center;
+    font-size:60px ;
+    color: rgb(70, 69, 69);
+    font-weight: bold;
+}
+.subheading{
+    text-align: center;
+      font-size:35px ;
+    color: rgb(95, 94, 94);
+    font-weight: bold;
+
+}
+
+.foooter {
+  width: 100%;
+  background-color: #0f0c29;
+  margin-top: 50px;
+  display: flex;
+  color: white;
+}
+
+
+.icons a {
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+}
+
+.icons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.lastpartfoooter {
+  width: 100%;
+  height: 10vh;
+  background-color: rgb(36, 35, 35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.lastpartfoooter a {
+  text-decoration: none;
+  color: #575656;
+}
+.try{
+  width: 100%;
+  height: 100px;
+  background-color: blue;
+}
